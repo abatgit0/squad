@@ -1,0 +1,85 @@
+.page {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 32px;
+  background: var(--paper-raised);
+  border: 1px solid var(--rule);
+  box-shadow:
+    0 1px 0 rgba(244, 240, 232, 0.04),
+    0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.card img {
+  width: 120px;
+  height: auto;
+}
+
+.card h1 {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.card p {
+  margin: 0;
+  color: var(--ash);
+  font-size: 14px;
+}
+
+.card label {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ash);
+}
+
+.card input {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  padding: 8px 0;
+  font-size: 16px;
+}
+
+.card input:focus {
+  border-bottom-color: var(--crimson);
+}
+
+.card button {
+  min-height: 48px;
+  margin-top: 6px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--ink);
+  color: var(--paper-raised);
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: var(--crimson);
+}
+
+.error {
+  color: var(--crimson) !important;
+}

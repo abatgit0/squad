@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SQUAD — Drop 001 waitlist</title>
+    <meta
+      name="description"
+      content="Join the SQUAD Drop 001 list. Tees, armless tops, beanies and polos. Limited run, ₦15,000–₦25,000. Opens 31 January 2027."
+    />
+    <meta name="theme-color" content="#0B0A09" />
+    <meta name="color-scheme" content="dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SQUAD — Drop 001 waitlist" />
+    <meta
+      property="og:description"
+      content="Tees, armless tops, beanies and polos. Limited run, ₦15,000–₦25,000. Opens 31 January 2027."
+    />
+    <link rel="icon" href="/icon.svg" sizes="any" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/fonts/archivo-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/drop-001-mobile.avif"
+      type="image/avif"
+      media="(max-width: 1080px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/drop-001-desktop.avif"
+      type="image/avif"
+      media="(min-width: 1081px)"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="/waitlist.css" />
+    <script src="/waitlist.js" defer></script>
+    <noscript><style>[data-countdown] { display: none; }</style></noscript>
+  </head>
+  <body>
+    <main class="page">
+      <div class="shell">
+        <header class="masthead">
+          <a class="brand" href="/waitlist" aria-label="SQUAD waitlist">
+            <img src="/squad-mark.svg" alt="" width="150" height="92" />
+          </a>
+
+          <dl class="meta">
+            <div>
+              <dt>Drop</dt>
+              <dd>001</dd>
+            </div>
+            <div>
+              <dt>Date</dt>
+              <dd>31.01.27</dd>
+            </div>
+            <div>
+              <dt>Time</dt>
+              <dd>18:00 WAT</dd>
+            </div>
+          </dl>
+
+          <p class="note">
+            Tees, armless tops, beanies and polos. Limited run,
+            <span class="nowrap">₦15,000–₦25,000</span>.
+          </p>
+          <p class="place">Lagos, Nigeria</p>
+        </header>
+
+        <section class="card" aria-labelledby="drop-title">
+          <div class="body">
+            <h1 class="title" id="drop-title">Drop 001 opens 31 January.</h1>
+
+            <div
+              class="countdown"
+              data-countdown
+              data-target="2027-01-31T18:00:00+01:00"
+              data-drop="001"
+            >
+              <div class="unit">
+                <span class="unitLabel">Days</span>
+                <span class="unitValue" data-unit="days">54</span>
+              </div>
+              <div class="unit">
+                <span class="unitLabel">Hours</span>
+                <span class="unitValue" data-unit="hours">00</span>
+              </div>
+              <div class="unit">
+                <span class="unitLabel">Mins</span>
+                <span class="unitValue" data-unit="mins">00</span>
+              </div>
+              <div class="unit">
+                <span class="unitLabel">Secs</span>
+                <span class="unitValue" data-unit="secs">00</span>
+              </div>
+            </div>
+
+            <div class="formWrap" data-form-wrap>
+              <form class="form" action="/api/waitlist" method="post" data-waitlist-form>
+                <div class="field">
+                  <label class="label" for="whatsapp">WhatsApp number</label>
+                  <input
+                    class="input"
+                    id="whatsapp"
+                    name="whatsapp"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    placeholder="0803 123 4567"
+                    aria-describedby="whatsapp-error"
+                    required
+                  />
+                  <p class="error" id="whatsapp-error" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label class="label" for="email">Email</label>
+                  <input
+                    class="input"
+                    id="email"
+                    name="email"
+                    type="email"
+                    inputmode="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    aria-describedby="email-error"
+                    required
+                  />
+                  <p class="error" id="email-error" hidden></p>
+                </div>
+
+                <label class="consent">
+                  <input
+                    type="checkbox"
+                    name="consent"
+                    value="on"
+                    aria-describedby="consent-error"
+                    required
+                  />
+                  <span class="check" aria-hidden="true"></span>
+                  <span>Text and email me only when this drop opens. No other messages.</span>
+                </label>
+                <p class="error" id="consent-error" hidden></p>
+
+                <!-- Off-screen and hidden from assistive tech; bots tend to fill it. -->
+                <div class="hp" aria-hidden="true">
+                  <label for="company">Company</label>
+                  <input id="company" name="company" type="text" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <p class="formError" data-form-error role="alert" hidden></p>
+
+                <button class="submit" type="submit">Join the list</button>
+              </form>
+            </div>
+
+            <div class="success" data-success hidden>
+              <p class="successLead" data-success-lead>You're in.</p>
+              <div class="stamp">
+                <span class="stampLabel">Member</span>
+                <span class="stampNo" data-member></span>
+                <span class="stampNote">Keep this number.</span>
+              </div>
+              <p class="successNote">
+                We’ll message this WhatsApp number when Drop 001 opens.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="photo"
+            data-gallery
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Drop 001 campaign images"
+          >
+            <div class="gallerySlides" data-gallery-slides>
+              <div
+                class="slide"
+                data-label="Graphic front"
+                role="group"
+                aria-roledescription="slide"
+                aria-label="1 of 3"
+              >
+                <picture>
+                  <source
+                    media="(max-width: 1080px)"
+                    type="image/avif"
+                    srcset="/images/drop-001-mobile-480.avif 480w, /images/drop-001-mobile.avif 800w"
+                    sizes="calc(100vw - 34px)"
+                  />
+                  <source
+                    media="(max-width: 1080px)"
+                    type="image/webp"
+                    srcset="/images/drop-001-mobile-480.webp 480w, /images/drop-001-mobile.webp 800w"
+                    sizes="calc(100vw - 34px)"
+                  />
+                  <source
+                    type="image/avif"
+                    srcset="/images/drop-001-desktop-480.avif 480w, /images/drop-001-desktop.avif 800w"
+                    sizes="(min-width: 1081px) 34vw, 1px"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="/images/drop-001-desktop-480.webp 480w, /images/drop-001-desktop.webp 800w"
+                    sizes="(min-width: 1081px) 34vw, 1px"
+                  />
+                  <img
+                    src="/images/drop-001-desktop-480.webp"
+                    width="800"
+                    height="1142"
+                    alt="White SQUAD t-shirt with a distressed black flag graphic and red SQUAD figures."
+                    fetchpriority="high"
+                    decoding="async"
+                    draggable="false"
+                  />
+                </picture>
+              </div>
+
+              <div
+                class="slide"
+                data-label="Blank front"
+                role="group"
+                aria-roledescription="slide"
+                aria-label="2 of 3"
+                aria-hidden="true"
+              >
+                <picture>
+                  <source
+                    media="(max-width: 1080px)"
+                    type="image/avif"
+                    data-srcset="/images/drop-001-blank-mobile-480.avif 480w, /images/drop-001-blank-mobile.avif 800w"
+                    sizes="calc(100vw - 34px)"
+                  />
+                  <source
+                    media="(max-width: 1080px)"
+                    type="image/webp"
+                    data-srcset="/images/drop-001-blank-mobile-480.webp 480w, /images/drop-001-blank-mobile.webp 800w"
+                    sizes="calc(100vw - 34px)"
+                  />
+                  <source
+                    type="image/avif"
+                    data-srcset="/images/drop-001-blank-desktop-480.avif 480w, /images/drop-001-blank-desktop.avif 800w"
+                    sizes="(min-width: 1081px) 34vw, 1px"
+                  />
+                  <source
+                    type="image/webp"
+                    data-srcset="/images/drop-001-blank-desktop-480.webp 480w, /images/drop-001-blank-desktop.webp 800w"
+                    sizes="(min-width: 1081px) 34vw, 1px"
+                  />
+                  <img
+                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                    data-src="/images/drop-001-blank-desktop-480.webp"
+                    width="800"
+                    height="1142"
+                    alt="The same white SQUAD t-shirt shown from the front with no print."
+                    loading="lazy"
+                    decoding="async"
+                    fetchpriority="low"
+                    draggable="false"
+                  />
+                </picture>
+              </div>
+
+              <div
+                class="slide"
+                data-label="Print detail"
+                role="group"
+                aria-roledescription="slide"
+                aria-label="3 of 3"
+                aria-hidden="true"
+              >
+                <picture>
+                  <source
+                    media="(max-width: 1080px)"
+                    type="image/avif"
+                    data-srcset="/images/drop-001-detail-mobile-480.avif 480w, /images/drop-001-detail-mobile.avif 800w"
+                    sizes="calc(100vw - 34px)"
+                  />
+                  <source
+                    media="(max-width: 1080px)"
+                    type="image/webp"
+                    data-srcset="/images/drop-001-detail-mobile-480.webp 480w, /images/drop-001-detail-mobile.webp 800w"
+                    sizes="calc(100vw - 34px)"
+                  />
+                  <source
+                    type="image/avif"
+                    data-srcset="/images/drop-001-detail-desktop-480.avif 480w, /images/drop-001-detail-desktop.avif 800w"
+                    sizes="(min-width: 1081px) 34vw, 1px"
+                  />
+                  <source
+                    type="image/webp"
+                    data-srcset="/images/drop-001-detail-desktop-480.webp 480w, /images/drop-001-detail-desktop.webp 800w"
+                    sizes="(min-width: 1081px) 34vw, 1px"
+                  />
+                  <img
+                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                    data-src="/images/drop-001-detail-desktop-480.webp"
+                    width="800"
+                    height="1142"
+                    alt="Close-up of the distressed black flag print and red SQUAD figures across the chest."
+                    loading="lazy"
+                    decoding="async"
+                    fetchpriority="low"
+                    draggable="false"
+                  />
+                </picture>
+              </div>
+            </div>
+
+            <div class="galleryControls" data-gallery-controls hidden>
+              <p class="galleryLabel" data-gallery-label>Graphic front</p>
+              <p class="galleryCounter" aria-hidden="true">
+                <span data-gallery-current>01</span> / <span data-gallery-total>03</span>
+              </p>
+
+              <button
+                class="galleryArrow galleryPrev"
+                type="button"
+                data-gallery-prev
+                aria-label="Previous image"
+              >
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M10 2 4 8l6 6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </button>
+
+              <button
+                class="galleryArrow galleryNext"
+                type="button"
+                data-gallery-next
+                aria-label="Next image"
+              >
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path
+                    d="M6 2l6 6-6 6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="square"
+                  />
+                </svg>
+              </button>
+
+              <div class="galleryDots" data-gallery-dots></div>
+              <p class="srOnly" aria-live="polite" data-gallery-status></p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
